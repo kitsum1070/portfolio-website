@@ -8,7 +8,7 @@ const portfolioWebsite: TProject = {
   tags: ["WebDev"],
   technologies: ["Next.js", "React", "TypeScript"],
   previewImg: ["/images/projects/portfolio-website-home.webp"],
-  github: "https://github.com/sum1070/portfolio-website",
+  github: "https://github.com/kitsum1070/portfolio-website",
   demo: undefined,
   lastUpdate: { source: "writeup-file" },
   writeup: { source: "file" },

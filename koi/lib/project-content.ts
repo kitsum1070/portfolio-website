@@ -72,7 +72,7 @@ export const resolveShortDescription = async (project: TProject): Promise<string
   return resolveContent(project, project.shortDescription);
 };
 
-const portfolioRepo = "https://github.com/sum1070/portfolio-website";
+const portfolioRepo = "https://github.com/kitsum1070/portfolio-website";
 const siteContentDir = "koi/data/projects"; // Path to the writeup folder
 
 // Fetch the last commit date of the writeup file from this repo (koi) using the GitHub API
